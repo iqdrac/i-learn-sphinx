@@ -1,0 +1,13 @@
+﻿repos:
+  - repo: local
+    hooks:
+      - id: rstcheck
+        name: rstcheck
+        entry: python -m rstcheck
+        language: system
+        types: [rst]
+      - id: sphinx-lint
+        name: sphinx-lint
+        entry: python -m sphinxlint
+        language: system
+        types: [rst]
