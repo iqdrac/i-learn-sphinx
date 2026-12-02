@@ -2,3 +2,4 @@ sphinx
 furo
 rstcheck
 sphinx-lint
+pre-commit
